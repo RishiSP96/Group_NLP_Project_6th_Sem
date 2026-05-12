@@ -1,0 +1,21 @@
+# ── Core UI ────────────────────────────────────────────────
+streamlit>=1.32.0
+
+# ── LLM / Intent Parsing ───────────────────────────────────
+openai>=1.0.0
+
+# ── Web Search ─────────────────────────────────────────────
+duckduckgo-search>=6.1.0
+
+# ── Browser Automation / Scraping ──────────────────────────
+playwright>=1.44.0
+# IMPORTANT: after pip install run:
+#   playwright install chromium
+
+# ── Semantic Ranking ───────────────────────────────────────
+sentence-transformers>=2.7.0
+torch>=2.1.0
+numpy>=1.26.0
+
+# ── Utilities ──────────────────────────────────────────────
+python-dotenv>=1.0.0
